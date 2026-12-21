@@ -1,0 +1,17 @@
+class Utas:
+    def tsenegleh(self, huvi):
+        self.tseneg += huvi
+        print(f"{self.ner}ын утас: {huvi}% цэнэглэлээ. Одоо {self.tseneg}%")
+
+
+bat = Utas()
+bat.ner = "Бат"
+bat.tseneg = 20
+
+saraa = Utas()
+saraa.ner = "Сараа"
+saraa.tseneg = 50
+
+bat.tsenegleh(30)
+saraa.tsenegleh(10)
+print(bat.tseneg, saraa.tseneg)
