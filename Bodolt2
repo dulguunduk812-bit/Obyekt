@@ -1,0 +1,14 @@
+class Nohoi:
+    def medeelel(self):
+        print(f"Нэр: {self.ner}, Нас: {self.nas}")
+
+    def hutsah(self):
+        print(f"{self.ner}: Ваф ваф!")
+
+
+nohoi = Nohoi()
+nohoi.ner = "Хэсэг"
+nohoi.nas = 3
+
+nohoi.medeelel()
+nohoi.hutsah()
