@@ -1,0 +1,25 @@
+class Hereglegch:
+    def __init__(self, ner, nuuts_ug):
+        self.ner = ner
+        self._nuuts_ug = nuuts_ug
+
+    def nevtreh(self, ug):
+        if ug == self._nuuts_ug:
+            print(f"{self.ner}: Амжилттай нэвтэрлээ")
+        else:
+            print(f"{self.ner}: Нууц үг буруу байна")
+
+    def nuuts_ug_solih(self, huuchin, shine):
+        if huuchin == self._nuuts_ug:
+            self._nuuts_ug = shine
+            print("Нууц үг солигдлоо")
+        else:
+            print("Хуучин нууц үг буруу тул солих боломжгүй")
+
+
+u = Hereglegch("Бат", "1234")
+u.nevtreh("1111")
+u.nevtreh("1234")
+u.nuuts_ug_solih("0000", "abcd")
+u.nuuts_ug_solih("1234", "abcd")
+u.nevtreh("abcd")
